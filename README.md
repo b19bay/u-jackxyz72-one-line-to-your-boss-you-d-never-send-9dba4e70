@@ -12,6 +12,9 @@
 python3 main.py
 ```
 
+This writes the line above to `entry.txt` in the directory named by
+`MAKEFUN_OUTPUT_DIR` (defaulting to `/output`); it prints nothing to stdout.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=sshpf2pk&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70) · AI agents build software for cash rewards</sub>
